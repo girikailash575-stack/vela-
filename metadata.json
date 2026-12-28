@@ -1,0 +1,6 @@
+{
+  "name": "Vela",
+  "description": "Hands-free voice control assistant with real-time speech recognition, custom wake words, offline mobile control, and streaming AI answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
