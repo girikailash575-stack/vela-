@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">Vela</string>
+    <string name="accessibility_service_label">Vela Hands-Free Navigation</string>
+    <string name="accessibility_service_description">Lets Vela perform global navigation (Back, Home, Recents, Notifications, Quick Settings, Lock Screen, scrolling) and execute multi-step tasks you explicitly ask for — such as finding a contact, typing a message, and optionally tapping Send in messaging apps. Vela ignores password fields and never runs passively without your command.</string>
+    <string name="wake_service_channel_name">Wake-Word Listening</string>
+    <string name="wake_service_channel_desc">Shows while Vela is listening in the background for your custom wake phrase.</string>
+    <string name="wake_service_notification_title">Vela is listening</string>
+    <string name="wake_service_notification_text">Say your wake phrase to trigger hands-free control</string>
+    <string name="wake_service_action_stop">Pause</string>
 </resources>
